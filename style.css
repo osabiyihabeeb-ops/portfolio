@@ -223,7 +223,7 @@ p a {
 
 .project-card img {
     width: 100%;
-    height: 70%;
+    height: 250px;
     object-fit: cover;
 }
 
