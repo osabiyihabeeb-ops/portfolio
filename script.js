@@ -43,22 +43,7 @@ form.addEventListener('submit', (e) => {
   form.reset(); // Clear the form after sending
 });
 
-    alert('Thank you, '+ name +' Your message has been sent.');
-    form.reset();
-});
 
- document.getElementById("click").addEventListener('click', () => {
-    document.getElementById("mail").innerText = "osabiyihabeeb@gmail.com";
-});
-
-
- document.getElementById("clickBtn").addEventListener('click', () => {
-    document.getElementById("email").innerText = "osabiyihabeeb@gmail.com";
-});
-
-document.getElementById("greetBtn").addEventListener('click', () => {
-    document.getElementById("message").innerText = "Hello, How are you doing?!";
-});
 
 
 
