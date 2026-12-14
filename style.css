@@ -153,7 +153,9 @@ p a {
 }
 
 .skills {
-    padding: 80px 20px;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
     text-align: center;
 }
 
@@ -171,6 +173,24 @@ p a {
     border-radius: 10px;
     font-weight: bold;
 }
+
+.skill-top {
+    display:  flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 6px; 
+}
+  .skill-bar-bg {
+      background: #e5e7eb;
+      height: 12px;
+      border-radius: 20px;
+      overflow: hidden; 
+  }
+  .skill-bar-fill {
+      background: linear-gradient(90deg, #7c3aed, #2563eb);
+      height: 100%;
+      border-radius: 20px;
+  }
 
 .projects {
     padding: 80px 20px;
