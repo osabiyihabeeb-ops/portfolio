@@ -187,7 +187,7 @@ p a {
       overflow: hidden; 
   }
   .skill-bar-fill {
-      background: linear-gradient(90deg, #7c3aed, #2563eb);
+      background: linear-gradient(90deg, #00b894, #00997a);
       height: 100%;
       border-radius: 20px;
   }
