@@ -1,5 +1,13 @@
+// Load saved theme on page load
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+}
+
+// toggle button
 function toggleDarkMode() {
   document.body.classList.toggle("dark-mode");
+  const isDark = document.body.classList.contains("dark");
+  localStorage.setItem("theme", isDark ? "dark" : "light");
 }
 
 
