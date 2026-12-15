@@ -20,7 +20,7 @@ menuToggle.addEventListener('click', () => {
 
 const form = document.getElementById("contact-form");
 
-form.addEventListener('submit', (e) => {
+form.addEventListener("submit", (e) => {
     e.preventDefault();
 
     const name = document.getElementById('name').value.trim();
