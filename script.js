@@ -37,6 +37,7 @@ form.addEventListener('submit', (e) => {
         alert("Please fill in all fields.");
         return;
     }
+
    
   const myNumber = "2347078809786"; // <-- CHANGE THIS to YOUR WhatsApp number, no + , no spaces
 
@@ -48,6 +49,8 @@ form.addEventListener('submit', (e) => {
   alert('Thank you, ' + name + ' Your message has been sent.');
   form.reset(); // Clear the form after sending
 });
+
+  }
 
 
 
