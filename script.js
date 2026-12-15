@@ -18,7 +18,7 @@ menuToggle.addEventListener('click', () => {
     navLinks.classList.toggle('active');
 });
 
-const form = document.getElementById('contact-form');
+const form = document.getElementById("contact-form");
 
 form.addEventListener('submit', (e) => {
     e.preventDefault();
