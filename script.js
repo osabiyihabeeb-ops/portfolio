@@ -16,10 +16,16 @@ const navLinks = document.querySelector('.nav-links');
 
 menuToggle.addEventListener('click', () => {
     navLinks.classList.toggle('active');
+  
+  if (menuToggle && navLinks) {
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
 });
+  }
 
+  
 const form = document.getElementById("contact-form");
-
+  if (form) {
 form.addEventListener('submit', (e) => {
     e.preventDefault();
 
