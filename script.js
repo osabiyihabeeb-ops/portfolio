@@ -20,7 +20,7 @@ menuToggle.addEventListener('click', () => {
 
 const form = document.getElementById("contact-form");
 
-form.addEventListener("submit", (e) => {
+form.addEventListener('submit', (e) => {
     e.preventDefault();
 
     const name = document.getElementById('name').value.trim();
@@ -31,7 +31,7 @@ form.addEventListener("submit", (e) => {
         alert("Please fill in all fields.");
         return;
     }
-    // This is the part that sends to WhatsApp - YOU ARE MISSING THIS
+   
   const myNumber = "2347078809786"; // <-- CHANGE THIS to YOUR WhatsApp number, no + , no spaces
 
   const text = `Hi Habeeb! 👋\n\nMy name is ${name}\nMy email is ${email}\n\nMessage: ${message}`;
@@ -39,7 +39,7 @@ form.addEventListener("submit", (e) => {
   const whatsappLink = `https://wa.me/${myNumber}?text=${encodeURIComponent(text)}`;
 
   window.open(whatsappLink, "_blank");
-
+  alert('Thank you, ' + name + ' Your message has been sent.');
   form.reset(); // Clear the form after sending
 });
 
